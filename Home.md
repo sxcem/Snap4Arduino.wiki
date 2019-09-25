@@ -12,8 +12,8 @@ Win10 build
 
 4 bash 进入linux
 
-root@LAPTOP-PI2JTOFN:/mnt/d/cmder/sn4a# ./prepare --all
-root@LAPTOP-PI2JTOFN:/mnt/d/cmder/sn4a# cd environments
+`root@LAPTOP-PI2JTOFN:/mnt/d/cmder/sn4a# ./prepare --all`
+`root@LAPTOP-PI2JTOFN:/mnt/d/cmder/sn4a# cd environments`
 root@LAPTOP-PI2JTOFN:/mnt/d/cmder/sn4a/environments# dir
 desktop  embedded  web
 root@LAPTOP-PI2JTOFN:/mnt/d/cmder/sn4a/environments# cd desktop
@@ -28,10 +28,10 @@ node_modules
 root@LAPTOP-PI2JTOFN:/mnt/d/cmder/sn4a/environments/desktop# cd ..
 root@LAPTOP-PI2JTOFN:/mnt/d/cmder/sn4a/environments# dir
 desktop  embedded  web
-root@LAPTOP-PI2JTOFN:/mnt/d/cmder/sn4a/environments# mkdir node_modules
+`root@LAPTOP-PI2JTOFN:/mnt/d/cmder/sn4a/environments# mkdir node_modules`
 root@LAPTOP-PI2JTOFN:/mnt/d/cmder/sn4a/environments# dir
 desktop  embedded  node_modules  web
-root@LAPTOP-PI2JTOFN:/mnt/d/cmder/sn4a/environments# cd node_modules
+`root@LAPTOP-PI2JTOFN:/mnt/d/cmder/sn4a/environments# cd node_modules`
 root@LAPTOP-PI2JTOFN:/mnt/d/cmder/sn4a/environments/node_modules# npm init -f
 npm WARN using --force I sure hope you know what you are doing.
 npm ERR! Linux 4.4.0-17134-Microsoft
@@ -46,7 +46,7 @@ npm ERR!     <https://github.com/npm/npm/issues>
 
 npm ERR! Please include the following file with any support request:
 npm ERR!     /mnt/d/cmder/sn4a/environments/node_modules/npm-debug.log
-root@LAPTOP-PI2JTOFN:/mnt/d/cmder/sn4a/environments/node_modules# npm install nw-builder --save-dev
+`root@LAPTOP-PI2JTOFN:/mnt/d/cmder/sn4a/environments/node_modules# npm install nw-builder --save-dev`
 
 [             .....] | extract:nw-builder: sill doParallel extract 210
 
@@ -60,7 +60,7 @@ root@LAPTOP-PI2JTOFN:/mnt/d/cmder/sn4a/environments/desktop/node_modules# cd ..
 root@LAPTOP-PI2JTOFN:/mnt/d/cmder/sn4a/environments/desktop# dir
 node_modules
 root@LAPTOP-PI2JTOFN:/mnt/d/cmder/sn4a/environments/desktop# cd ..
-root@LAPTOP-PI2JTOFN:/mnt/d/cmder/sn4a/environments# npm init -f
+`root@LAPTOP-PI2JTOFN:/mnt/d/cmder/sn4a/environments# npm init -f`
 npm WARN using --force I sure hope you know what you are doing.
 Wrote to /mnt/d/cmder/sn4a/environments/package.json:
 
@@ -82,11 +82,14 @@ Wrote to /mnt/d/cmder/sn4a/environments/package.json:
 }
 
 
-root@LAPTOP-PI2JTOFN:/mnt/d/cmder/sn4a/environments# npm install formidable --save
+`root@LAPTOP-PI2JTOFN:/mnt/d/cmder/sn4a/environments# npm install formidable --save`
 environments@1.0.0 /mnt/d/cmder/sn4a/environments
 └── formidable@1.2.1
 
 npm WARN environments@1.0.0 No description
 npm WARN environments@1.0.0 No repository field.
-root@LAPTOP-PI2JTOFN:/mnt/d/cmder/sn4a/environments# cd node_modules
-root@LAPTOP-PI2JTOFN:/mnt/d/cmder/sn4a/environments/node_modules# npm install nw-builder --save-dev
+`root@LAPTOP-PI2JTOFN:/mnt/d/cmder/sn4a/environments# cd node_modules`
+`root@LAPTOP-PI2JTOFN:/mnt/d/cmder/sn4a/environments/node_modules# npm install nw-builder --save-dev`
+`root@LAPTOP-PI2JTOFN:/mnt/d/cmder/sn4a/environments/node_modules# cd ..`
+`root@LAPTOP-PI2JTOFN:/mnt/d/cmder/sn4a/environments# cd ..`
+`root@LAPTOP-PI2JTOFN:/mnt/d/cmder/sn4a# ./build --platform=desktop/win/64`
