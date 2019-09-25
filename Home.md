@@ -8,7 +8,7 @@ Win10 build
 2 win10下安装ubuntu子系统
 3 cmder打开
 4 bash 进入linux
-'root@LAPTOP-PI2JTOFN:/mnt/d/cmder/sn4a# ./prepare --all
+root@LAPTOP-PI2JTOFN:/mnt/d/cmder/sn4a# ./prepare --all
 root@LAPTOP-PI2JTOFN:/mnt/d/cmder/sn4a# cd environments
 root@LAPTOP-PI2JTOFN:/mnt/d/cmder/sn4a/environments# dir
 desktop  embedded  web
@@ -84,4 +84,4 @@ environments@1.0.0 /mnt/d/cmder/sn4a/environments
 
 npm WARN environments@1.0.0 No description
 npm WARN environments@1.0.0 No repository field.
-root@LAPTOP-PI2JTOFN:/mnt/d/cmder/sn4a/environments#'
+root@LAPTOP-PI2JTOFN:/mnt/d/cmder/sn4a/environments#
