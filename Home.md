@@ -88,4 +88,5 @@ environments@1.0.0 /mnt/d/cmder/sn4a/environments
 
 npm WARN environments@1.0.0 No description
 npm WARN environments@1.0.0 No repository field.
-root@LAPTOP-PI2JTOFN:/mnt/d/cmder/sn4a/environments#
+root@LAPTOP-PI2JTOFN:/mnt/d/cmder/sn4a/environments# cd node_modules
+root@LAPTOP-PI2JTOFN:/mnt/d/cmder/sn4a/environments/node_modules# npm install nw-builder --save-dev
