@@ -5,9 +5,13 @@ Win10 build
 在大神们的基础上克隆了这个版本自嗨！
 
 1 win10 安装 cmder、git、torisegit
+
 2 win10下安装ubuntu子系统
+
 3 cmder打开
+
 4 bash 进入linux
+
 root@LAPTOP-PI2JTOFN:/mnt/d/cmder/sn4a# ./prepare --all
 root@LAPTOP-PI2JTOFN:/mnt/d/cmder/sn4a# cd environments
 root@LAPTOP-PI2JTOFN:/mnt/d/cmder/sn4a/environments# dir
