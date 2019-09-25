@@ -146,3 +146,21 @@ npm WARN environments@1.0.0 No repository field.
 `root@LAPTOP-PI2JTOFN:/mnt/d/cmder/sn4a/environments# cd ..`
 
 `root@LAPTOP-PI2JTOFN:/mnt/d/cmder/sn4a# ./build --platform=desktop/win/64`
+
+Zipping src/widgets.js
+
+Zipping src/xml.js
+
+Zipping src/ypr.js
+
+Zipping version
+
+desktop/win/64
+
+Removing temporary files...
+
+Copying license file over...
+
+Done!
+
+root@LAPTOP-PI2JTOFN:/mnt/d/cmder/sn4a#
